@@ -1,0 +1,1 @@
+The goal of the game is to eliminate all of the enemies coming toward you without letting any enemy pass you or hit you or you will take damage. Reach 0 health and you lose, each dead enemy has a chance to drop rewards and rewards can be used for better weapons to kill stronger enemies. 
