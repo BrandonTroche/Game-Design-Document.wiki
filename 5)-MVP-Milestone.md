@@ -26,6 +26,7 @@
 - Polish gameplay and level feel as much as possible
 - Polish special move capabilities 
 - Work on and finish a first tutorial
+- Work on sounds and music if not already finished
 
 **Week Six (8/10/15 - 8/14/15) - Polish some more you idiot**
 - polish tutorial and determine if there are any other areas of the game that need polish
