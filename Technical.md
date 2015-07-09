@@ -46,17 +46,17 @@ Gameplay:
 
 [CCB files]:
 
-Runner
-Walker
-Crawler
-Thrower
-Player
-Health bar
-Experience bar
-Gameplay
-Menu
-Level(s)
-Coins/gold
+- Runner
+- Walker
+- Crawler
+- Thrower
+- Player
+- Health bar
+- Experience bar
+- Gameplay
+- Menu
+- Level(s)
+- Coins/gold
 
 
 
