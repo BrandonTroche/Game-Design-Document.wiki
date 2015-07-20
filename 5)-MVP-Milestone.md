@@ -5,9 +5,9 @@
 **Week Two (7/13/15 - 7/17/15) - Finish playable mechanics**
 - Enable tilt movement mechanic for player.
 - _Spawn a few enemies and work out their motion paths to get to the player._
-_- Enable physics and set up collisions between our player and first enemy._
-_- Work on health for player and enemies _
-_- Setup play menu and game over._
+- _Enable physics and set up collisions between our player and first enemy._
+- _Work on health for player and enemies _
+- _Setup play menu and game over._
 
 **Week Three (7/20/15 - 7/24/15) - Level design and random position generation**
 - work on random position generation to save time making levels.
