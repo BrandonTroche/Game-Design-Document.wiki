@@ -1,6 +1,6 @@
 **Week One (7/9/15 - 7/11/15) - Initial setup**
-- Create Environments and menu screens
-- Setup Gameplay UI and begin to work on the level layers.
+- //Create Environments and menu screens
+- //Setup Gameplay UI and begin to work on the level layers.
 
 **Week Two (7/13/15 - 7/17/15) - Finish playable mechanics**
 - Enable tilt movement mechanic for player.
