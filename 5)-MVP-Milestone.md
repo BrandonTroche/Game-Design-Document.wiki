@@ -12,7 +12,7 @@
 **Week Three (7/20/15 - 7/24/15) - Level design and random position generation**
 - //work on random position generation to save time making levels.
 - //Have functioning exp bar and player levels
-- work on having monsters dropping coins and other items perhaps.
+- //work on having monsters dropping coins and other items perhaps.
 - work on removing anything collected from levels that were failed.
 - Try to code other enemies if possible.
 - See if at least one "special" move can be implemented to make killing faster and more efficient to allow for more interesting level design. 
