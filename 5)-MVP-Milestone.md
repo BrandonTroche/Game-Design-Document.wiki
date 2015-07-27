@@ -15,7 +15,7 @@
 - //work on having monsters dropping coins and other items perhaps.
 - work on removing anything collected from levels that were failed.
 - //Try to code other enemies if possible.
-- See if at least one "special" move can be implemented to make killing faster and more efficient to allow for more interesting level design. 
+- //See if at least one "special" move can be implemented to make killing faster and more efficient to allow for more interesting level design. 
 
 **Week Four (7/27/15 - 7/31/15) - Finish at least 10 levels with random generation**
 - Work on at least having 10 playable and beatable levels.
