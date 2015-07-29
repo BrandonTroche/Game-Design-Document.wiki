@@ -3,7 +3,7 @@
 - //Setup Gameplay UI and begin to work on the level layers.
 
 **Week Two (7/13/15 - 7/17/15) - Finish playable mechanics**
-- Enable tilt movement mechanic for player.
+- //Enable tilt movement mechanic for player.
 - //Spawn a few enemies and work out their motion paths to get to the player.
 - //Enable physics and set up collisions between our player and first enemy.
 - //Work on health for player and enemies.
