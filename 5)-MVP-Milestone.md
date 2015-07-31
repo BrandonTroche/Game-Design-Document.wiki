@@ -20,6 +20,7 @@
 **Week Four (7/27/15 - 7/31/15) - Finish at least 10 levels with random generation**
 - Work on at least having 10 playable and beatable levels.
 - Work on a use for the coins that are collected.
+- Level failing + Level beating UI
 - //Put in a knock-back animation
 - //Come up with an algorithm for experience growth and leveling up and work out the correlation to how much exp an enemy should give based on the needed exp between levels. 
 - //Use these levels to skew damage given and damage taken to increase difficulty but also increase player capability.
