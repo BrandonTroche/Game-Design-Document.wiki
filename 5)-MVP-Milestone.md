@@ -28,6 +28,7 @@
 
 **Week Five (8/3/15 - 8/7/15) - Polish Polish Polish!**
 - //Make game accessible to iPhone 4s, 5, 5s, 6 as previously only accessible to 6 then only to 4s.
+- //Polish animations so they are independent. 
 - Polish gameplay and level feel as much as possible
 - Polish special move capabilities 
 - Work on and finish a first tutorial
