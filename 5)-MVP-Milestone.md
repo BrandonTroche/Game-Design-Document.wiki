@@ -19,7 +19,7 @@
 
 **Week Four (7/27/15 - 7/31/15) - Finish at least 10 levels with random generation**
 - Work on at least having 10 playable and beatable levels.
-- Work on a use for the coins that are collected.
+- //Work on a use for the coins that are collected. (Used for Score instead)
 - //Level failing + Level beating UI
 - //Put in a knock-back animation
 - //Come up with an algorithm for experience growth and leveling up and work out the correlation to how much exp an enemy should give based on the needed exp between levels. 
@@ -29,11 +29,11 @@
 **Week Five (8/3/15 - 8/7/15) - Polish Polish Polish!**
 - //Make game accessible to iPhone 4s, 5, 5s, 6 as previously only accessible to 6 then only to 4s.
 - //Polish animations so they are independent. 
-- Polish gameplay and level feel as much as possible
+- //Polish gameplay and level feel as much as possible
 - Polish special move capabilities 
 - Work on and finish a first tutorial
 - Work on sounds and music if not already finished
 
 **Week Six (8/10/15 - 8/14/15) - Polish some more you idiot**
 - polish tutorial and determine if there are any other areas of the game that need polish
-- see if there is time to add and small features like weapons and such
+- //see if there is time to add and small features like weapons and such
