@@ -40,7 +40,7 @@
 - polish coin collect animation and sound
 - polish sword swinging sound
 - polish enemy getting hit animation (flash red for a sec) and death animation (smoke) and sound
-- polish level select background (to match main scene) 
+- //polish level select background (to match main scene) 
 - make a censor node for collection coins
 - add infinite mode 
 - //polish opening scene animation
