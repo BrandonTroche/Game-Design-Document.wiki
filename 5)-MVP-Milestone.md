@@ -31,9 +31,19 @@
 - //Polish animations so they are independent. 
 - //Polish gameplay and level feel as much as possible
 - //Polish special move capabilities 
+- //Create dictionary to hold all level information
 - Work on and finish a first tutorial
 - Work on sounds and music if not already finished
 
 **Week Six (8/10/15 - 8/14/15) - Polish some more you idiot**
 - polish tutorial and determine if there are any other areas of the game that need polish
+- polish coin collect animation and sound
+- polish sword swinging sound
+- polish enemy getting hit animation (flash red for a sec) and death animation (smoke) and sound
+- polish level select background (to match main scene) 
+- add infinite mode 
+- //polish opening scene animation
+- //polish opening scene play button
+- //polish opening scene music
+- //polish button selection highlights
 - //see if there is time to add and small features like weapons and such
