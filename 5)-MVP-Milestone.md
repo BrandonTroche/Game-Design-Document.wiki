@@ -39,14 +39,14 @@
 - polish tutorial and determine if there are any other areas of the game that need polish
 - //polish coin collect animation 
 - //polish coin collect sound
-- truly randomize enemy positions
+- //truly randomize enemy positions
+- door open sound
 - work on warning for player health
-- println for when player is level 4 and hits a goblin.
 - polish sword swinging sound
 - polish enemy getting hit animation (flash red for a sec) and death animation (smoke) and sound
 - //polish level select background (to match main scene) 
 - //make a sensor node for collection coins
-- add infinite mode 
+- //add infinite mode 
 - //polish opening scene animation
 - //polish opening scene play button
 - //polish opening scene music
