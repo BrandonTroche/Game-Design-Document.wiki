@@ -18,7 +18,7 @@
 - //See if at least one "special" move can be implemented to make killing faster and more efficient to allow for more interesting level design. 
 
 **Week Four (7/27/15 - 7/31/15) - Finish at least 10 levels with random generation**
-- Work on at least having 10 playable and beatable levels.
+- //Work on at least having 10 playable and beatable levels.
 - //Work on a use for the coins that are collected. (Used for Score instead)
 - //Level failing + Level beating UI
 - //Put in a knock-back animation
@@ -37,11 +37,12 @@
 
 **Week Six (8/10/15 - 8/14/15) - Polish some more you idiot**
 - polish tutorial and determine if there are any other areas of the game that need polish
-- polish coin collect animation and sound
+- //polish coin collect animation 
+- polish coin collect sound
 - polish sword swinging sound
 - polish enemy getting hit animation (flash red for a sec) and death animation (smoke) and sound
 - //polish level select background (to match main scene) 
-- make a censor node for collection coins
+- //make a sensor node for collection coins
 - add infinite mode 
 - //polish opening scene animation
 - //polish opening scene play button
