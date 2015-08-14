@@ -38,7 +38,10 @@
 **Week Six (8/10/15 - 8/14/15) - Polish some more you idiot**
 - polish tutorial and determine if there are any other areas of the game that need polish
 - //polish coin collect animation 
-- polish coin collect sound
+- //polish coin collect sound
+- truly randomize enemy positions
+- work on warning for player health
+- println for when player is level 4 and hits a goblin.
 - polish sword swinging sound
 - polish enemy getting hit animation (flash red for a sec) and death animation (smoke) and sound
 - //polish level select background (to match main scene) 
