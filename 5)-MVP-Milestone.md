@@ -32,18 +32,15 @@
 - //Polish gameplay and level feel as much as possible
 - //Polish special move capabilities 
 - //Create dictionary to hold all level information
-- Work on and finish a first tutorial
-- Work on sounds and music if not already finished
+- //Work on and finish a first tutorial
+- //Work on sounds and music if not already finished
 
 **Week Six (8/10/15 - 8/14/15) - Polish some more you idiot**
-- polish tutorial and determine if there are any other areas of the game that need polish
+- //polish tutorial and determine if there are any other areas of the game that need polish
 - //polish coin collect animation 
 - //polish coin collect sound
 - //truly randomize enemy positions
-- door open sound
-- work on warning for player health
-- polish sword swinging sound
-- death animation (smoke) and sound
+- //death animation (smoke) and sound
 - //polish enemy getting hit animation (flash red for a sec)
 - //polish level select background (to match main scene) 
 - //make a sensor node for collection coins
