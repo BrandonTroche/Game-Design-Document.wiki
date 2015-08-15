@@ -43,7 +43,8 @@
 - door open sound
 - work on warning for player health
 - polish sword swinging sound
-- polish enemy getting hit animation (flash red for a sec) and death animation (smoke) and sound
+- death animation (smoke) and sound
+- //polish enemy getting hit animation (flash red for a sec)
 - //polish level select background (to match main scene) 
 - //make a sensor node for collection coins
 - //add infinite mode 
